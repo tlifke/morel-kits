@@ -1,0 +1,30 @@
+name: Learning
+slug: learning
+version: 0.1.0
+kind: foundational
+author: Tyler Lifke
+description: >
+  Foundational Kit — tracks a learner's progress through subjects, curriculum
+  modules, and tutoring sessions. Curriculum content comes from Extension Kits
+  (e.g. mech-interp-tutor). Without an Extension Kit installed, this is a
+  generic progress tracker.
+
+provenance:
+  forked_from: null
+  created_at: 2026-04-15
+
+artifacts:
+  skill: skill.md
+  # adapter implementation still lives in morel-platform during transition;
+  # decoupling is tracked as follow-up work. See top-level README.
+
+resources:
+  - name: subjects
+    description: Top-level things the user is learning
+    access: [read, write]
+  - name: modules
+    description: Curriculum units within a subject
+    access: [read, write]
+  - name: sessions
+    description: Append-mostly log of tutoring sessions
+    access: [read, write]

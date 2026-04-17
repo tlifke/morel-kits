@@ -1,0 +1,21 @@
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.DS_Store
+.env
+.env.local
+.idea/
+.vscode/
+*.log
+.turbo/
+
+# iOS
+sdk/ios/.build/
+sdk/ios/Packages/
+sdk/ios/*.xcodeproj/xcuserdata/
+
+# Android
+sdk/android/.gradle/
+sdk/android/build/
+sdk/android/local.properties

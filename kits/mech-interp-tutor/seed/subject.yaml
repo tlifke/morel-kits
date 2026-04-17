@@ -1,0 +1,53 @@
+subject:
+  slug: mech_interp
+  name: Mechanistic Interpretability
+  current_stage: Pre-assessment
+  cross_cutting:
+    python_comfort: "high — uses Python professionally as a data scientist"
+    pytorch_comfort: "unknown — assess during Module 0"
+    math_comfort: "unknown — likely decent given DS role, linear algebra depth unclear"
+    visualization_skills: "likely strong given data science background — assess preferred tools"
+    neuroscience_bridges_used: []
+    recurring_misconceptions: []
+    learning_preferences: "Socratic, explain-to-learn, motivated by building, prefers engagement over reading, connects well through analogy"
+
+modules:
+  - slug: module_0_prerequisites
+    name: "Module 0: Prerequisites"
+    sort_order: 0
+    notes: "Assessment-only. Probes NN basics, linear algebra, PyTorch fluency, probability/softmax intuition, and surface-level transformer knowledge. Surfaces neuroscience analogies to use throughout."
+
+  - slug: module_1_transformer_internals
+    name: "Module 1: Transformer Internals — The Architecture"
+    sort_order: 1
+    notes: "Embeddings, residual stream as cortical bus, attention (Q/K/V), multi-head, MLPs, LayerNorm, unembedding. Build: residual stream visualizer for GPT-2 small."
+
+  - slug: module_2_residual_stream_composition
+    name: "Module 2: The Residual Stream and Composition"
+    sort_order: 2
+    notes: "Decomposition, Q/K/V-composition, virtual weights, message-passing intuition. Build: per-component contribution decomposer."
+
+  - slug: module_3_logit_attribution
+    name: "Module 3: Logit Attribution"
+    sort_order: 3
+    notes: "Logit lens, direct logit attribution, logit difference. Build: ranked contributor bar chart + logit lens view."
+
+  - slug: module_4_attention_patterns
+    name: "Module 4: Attention Patterns and Information Movement"
+    sort_order: 4
+    notes: "Head types (previous-token, induction, name-mover), induction circuits, attention ≠ importance. Build: interactive attention viewer + induction head detector."
+
+  - slug: module_5_activation_patching
+    name: "Module 5: Activation Patching and Causal Tracing"
+    sort_order: 5
+    notes: "Patching as causal intervention (lesion study analogy). Patching vs. ablation, path patching. Build: activation patching heatmap."
+
+  - slug: module_6_sparse_autoencoders
+    name: "Module 6: Sparse Autoencoders and Features"
+    sort_order: 6
+    notes: "Superposition, polysemanticity, SAEs, dictionary learning. Neuroscience bridge: Olshausen & Field sparse coding. Build: pretrained SAE feature viewer."
+
+  - slug: module_7_circuits
+    name: "Module 7: Circuits — Putting It All Together"
+    sort_order: 7
+    notes: "Circuits as subgraphs, IOI / induction / greater-than, faithfulness/completeness/minimality, ACDC. Capstone: trace a circuit end-to-end, write it up with embedded visualizations."

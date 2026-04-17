@@ -1,0 +1,33 @@
+name: Mechanistic Interpretability Tutor
+slug: mech-interp-tutor
+version: 1.0.0
+extends: [learning]
+author: Tyler Lifke + Claude
+description: >
+  Socratic tutor for learning mechanistic interpretability of LLMs. Builds
+  on a neuroscience background, leans on build-to-learn via a Python
+  visualizer package. Eight-module curriculum from transformer internals
+  through circuits. Updates the learner's knowledge state after every
+  substantive session.
+
+provenance:
+  forked_from: null
+  created_at: 2026-04-15
+
+artifacts:
+  skill: skill.md
+  references:
+    - references/curriculum.md
+  seed: seed/subject.yaml
+
+# Permissions this Extension Kit expects to be granted against its
+# parent Foundational Kit when installed. The installer doesn't enforce
+# these yet — informational for now, enforcement comes with the full
+# Kit registry.
+permissions:
+  - resource: learning.subjects
+    access: [read, write]
+  - resource: learning.modules
+    access: [read, write]
+  - resource: learning.sessions
+    access: [read, write]

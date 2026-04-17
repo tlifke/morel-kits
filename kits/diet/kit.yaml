@@ -1,0 +1,32 @@
+name: Diet
+slug: diet
+version: 0.1.0
+kind: foundational
+author: Tyler Lifke
+description: >
+  Foundational Kit — food logging, workouts, body measurements, and diet
+  settings. Ships the data contract; Flourish UI and any future diet-focused
+  Extension Kits build on top.
+
+provenance:
+  forked_from: null
+  created_at: 2026-04-15
+
+artifacts:
+  skill: skill.md
+  # adapter implementation still lives in morel-platform during transition;
+  # decoupling is tracked as follow-up work. See top-level README.
+
+resources:
+  - name: food_logs
+    description: Daily food entries with macros
+    access: [read, write]
+  - name: settings
+    description: Diet targets and preferences
+    access: [read, write]
+  - name: workouts
+    description: Logged workout sessions with exercises and sets
+    access: [read, write]
+  - name: body_measurements
+    description: Weight, body fat, circumference measurements
+    access: [read, write]
